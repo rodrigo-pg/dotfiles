@@ -1,7 +1,17 @@
 return {
   {
     "folke/snacks.nvim",
-    opts = { indent = { enabled = false } },
+    opts = {
+      indent = { enabled = false },
+      picker = {
+        sources = {
+          explorer = { hidden = true, ignored = true },
+          files = { hidden = true, ignored = true },
+          grep = { hidden = true, ignored = true },
+          grep_word = { hidden = true, ignored = true },
+        },
+      },
+    },
   },
   -- Keep the theme from the previous configuration.
   { "LazyVim/LazyVim", opts = { colorscheme = "habamax" } },
