@@ -63,6 +63,8 @@
     <section><h2>Files and projects</h2><table aria-label="Files and projects"><tbody>
       <tr><td><kbd>Space e</kbd></td><td>File explorer</td></tr>
       <tr><td><kbd>Space Space</kbd></td><td>Find files in the project</td></tr>
+      <tr><td><kbd>c</kbd></td><td>In the explorer: highlight a file, press <kbd>c</kbd>, type a new name, and press <kbd>Enter</kbd> to duplicate the saved file</td></tr>
+      <tr><td><kbd>u</kbd></td><td>In the explorer: refresh the file tree</td></tr>
       <tr><td><kbd>H</kbd> / <kbd>I</kbd></td><td>In the explorer: toggle hidden files / Git-ignored files</td></tr>
       <tr><td><kbd>Alt+h</kbd> / <kbd>Alt+i</kbd></td><td>In file search: toggle hidden files / Git-ignored files</td></tr>
       <tr><td><kbd>Space /</kbd></td><td>Search project text</td></tr>
@@ -86,16 +88,18 @@
     </tbody></table></section>
     <section><h2>Basic editing</h2><table aria-label="Basic editing"><tbody>
       <tr><td><kbd>i</kbd> / <kbd>a</kbd></td><td>Insert before / after the cursor</td></tr>
+      <tr><td><kbd>I</kbd></td><td>In normal mode: insert before the first non-blank character on the line</td></tr>
       <tr><td><kbd>o</kbd> / <kbd>O</kbd></td><td>Create a line below / above and start typing</td></tr>
       <tr><td><kbd>Esc</kbd></td><td>Return to normal mode</td></tr>
       <tr><td><kbd>v</kbd> / <kbd>V</kbd></td><td>Select text / lines</td></tr>
+      <tr><td><kbd>Ctrl+v</kbd></td><td>Enter visual block mode to select a rectangle; extend it across lines with <kbd>j</kbd> or <kbd>k</kbd></td></tr>
+      <tr><td><kbd>I</kbd> / <kbd>A</kbd></td><td>In visual block mode: insert on the left / right of the block. Type on the first line, then press <kbd>Esc</kbd> to apply to all selected lines</td></tr>
       <tr><td><kbd>yy</kbd> / <kbd>dd</kbd></td><td>Copy / cut line</td></tr>
       <tr><td><kbd>p</kbd></td><td>Paste after the cursor or below the line</td></tr>
       <tr><td><kbd>u</kbd> / <kbd>Ctrl+r</kbd></td><td>Undo / redo</td></tr>
       <tr><td><kbd>gcc</kbd></td><td>Comment / uncomment line</td></tr>
       <tr><td><kbd>gc</kbd></td><td>Comment / uncomment selection in visual mode</td></tr>
-      <tr><td><kbd>Ctrl+s</kbd></td><td>Save, including in insert mode</td></tr>
-    </tbody></table></section>
+    </tbody></table><p class="note">Example: add <code># </code> to three lines with <kbd>0</kbd> <kbd>Ctrl+v</kbd> <kbd>2j</kbd> <kbd>I</kbd>, type <code># </code>, then press <kbd>Esc</kbd>.</p></section>
     <section><h2>Windows and terminal</h2><table aria-label="Windows and terminal"><tbody>
       <tr><td><kbd>Space -</kbd></td><td>Split window horizontally</td></tr>
       <tr><td><kbd>Space |</kbd></td><td>Split window vertically</td></tr>
@@ -110,6 +114,7 @@
       <tr><td><kbd>gd</kbd></td><td>Go to definition</td></tr>
       <tr><td><kbd>gr</kbd></td><td>Find references</td></tr>
       <tr><td><kbd>K</kbd></td><td>Symbol documentation</td></tr>
+      <tr><td><kbd>Ctrl+k</kbd></td><td>Show the function signature in insert mode when supported by the language server</td></tr>
       <tr><td><kbd>Space ss</kbd></td><td>Find symbols in the current file</td></tr>
       <tr><td><kbd>Space cr</kbd></td><td>Rename symbol</td></tr>
       <tr><td><kbd>Space ca</kbd></td><td>Code actions</td></tr>
@@ -152,7 +157,10 @@
       <tr><td><kbd>Space l</kbd></td><td>Manage plugins with Lazy</td></tr>
     </tbody></table></section>
     <section><h2>Saving and quitting</h2><table aria-label="Saving and quitting"><tbody>
+      <tr><td><kbd>Ctrl+s</kbd></td><td>Save the file in normal or insert mode without changing modes</td></tr>
       <tr><td><kbd>:w</kbd> <kbd>Enter</kbd></td><td>Save file</td></tr>
+      <tr><td><kbd>:w new.py</kbd> <kbd>Enter</kbd></td><td>Write a copy of the current buffer, including unsaved edits, and keep editing the original</td></tr>
+      <tr><td><kbd>:saveas new.py</kbd> <kbd>Enter</kbd></td><td>Write a copy of the current buffer and switch to the new file</td></tr>
       <tr><td><kbd>:wq</kbd> <kbd>Enter</kbd></td><td>Save and close window</td></tr>
       <tr><td><kbd>:q!</kbd> <kbd>Enter</kbd></td><td>Close without saving changes to the current buffer</td></tr>
       <tr><td><kbd>Space qq</kbd></td><td>Quit all windows; warns about unsaved changes</td></tr>

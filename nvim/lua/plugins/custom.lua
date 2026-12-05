@@ -13,8 +13,8 @@ return {
       },
     },
   },
-  -- Keep the theme from the previous configuration.
-  { "LazyVim/LazyVim", opts = { colorscheme = "habamax" } },
+  { "savq/melange-nvim", lazy = false, priority = 1000 },
+  { "LazyVim/LazyVim", opts = { colorscheme = "melange" } },
   {
     "xiyaowong/transparent.nvim",
     lazy = false,

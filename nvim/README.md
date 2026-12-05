@@ -1,6 +1,6 @@
 # LazyVim + Kotlin + Go
 
-Based on the official LazyVim starter, with the habamax theme and transparent.nvim.
+Based on the official LazyVim starter, with the Melange theme and transparent.nvim.
 
 ## Files
 
@@ -118,9 +118,8 @@ pom.xml, or workspace.json. The server includes a Java runtime. Compiling or
 importing projects may still require JAVA_HOME pointing to a JDK compatible
 with the project and Gradle version. No shell profiles were changed.
 
-Validated: official LSP initialization in a test root, habamax loading,
-background transparency, and Kotlin parser installation. Building a real user
-project was not tested.
+Validated: official LSP initialization in a test root and Kotlin parser
+installation. Building a real user project was not tested.
 
 To reinstall the server if removed:
 
