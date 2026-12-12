@@ -90,6 +90,7 @@
       <tr><td><kbd>i</kbd> / <kbd>a</kbd></td><td>Insert before / after the cursor</td></tr>
       <tr><td><kbd>I</kbd></td><td>In normal mode: insert before the first non-blank character on the line</td></tr>
       <tr><td><kbd>o</kbd> / <kbd>O</kbd></td><td>Create a line below / above and start typing</td></tr>
+      <tr><td><kbd>O</kbd> → type → <kbd>Enter</kbd> → <kbd>Esc</kbd></td><td>Insert text above the current line and leave a blank line between them. Press <kbd>Enter</kbd> before typing instead to leave the blank line above the new text</td></tr>
       <tr><td><kbd>Esc</kbd></td><td>Return to normal mode</td></tr>
       <tr><td><kbd>v</kbd> / <kbd>V</kbd></td><td>Select text / lines</td></tr>
       <tr><td><kbd>Ctrl+v</kbd></td><td>Enter visual block mode to select a rectangle; extend it across lines with <kbd>j</kbd> or <kbd>k</kbd></td></tr>
@@ -103,11 +104,12 @@
     <section><h2>Windows and terminal</h2><table aria-label="Windows and terminal"><tbody>
       <tr><td><kbd>Space -</kbd></td><td>Split window horizontally</td></tr>
       <tr><td><kbd>Space |</kbd></td><td>Split window vertically</td></tr>
-      <tr><td><kbd>Ctrl+h/j/k/l</kbd></td><td>Move to the left / lower / upper / right window</td></tr>
+      <tr><td><kbd>Ctrl+h/j/k/l</kbd></td><td>Move to the left / lower / upper / right window. With the explorer open on the left, <kbd>Ctrl+h</kbd> focuses it and <kbd>Ctrl+l</kbd> returns to the editor. Vim equivalents: <kbd>Ctrl+w</kbd> then <kbd>h</kbd> or <kbd>l</kbd></td></tr>
       <tr><td><kbd>Space wd</kbd></td><td>Close current window</td></tr>
       <tr><td><kbd>Space wm</kbd></td><td>Maximize / restore window</td></tr>
       <tr><td><kbd>Space ft</kbd></td><td>Open terminal at the project root</td></tr>
-      <tr><td><kbd>Ctrl+/</kbd></td><td>Show / hide terminal, including in terminal mode</td></tr>
+      <tr><td><kbd>Ctrl+/</kbd></td><td>Show the project terminal or hide it when focused, without stopping the session</td></tr>
+      <tr><td><kbd>exit</kbd> <kbd>Enter</kbd></td><td>In the terminal shell: end the session instead of hiding it</td></tr>
       <tr><td><kbd>Ctrl+\</kbd> <kbd>Ctrl+n</kbd></td><td>Leave terminal input mode</td></tr>
     </tbody></table></section>
     <section><h2>Code and diagnostics</h2><table aria-label="Code and diagnostics"><tbody>
@@ -137,6 +139,12 @@
       <tr><td><kbd>Space du</kbd></td><td>Toggle debugger panel</td></tr>
       <tr><td><kbd>Space td</kbd></td><td>Debug nearest test</td></tr>
     </tbody></table></section>
+    <section><h2>Running Rust</h2><table aria-label="Running Rust"><tbody>
+      <tr><td><kbd>:RustLsp runnables</kbd></td><td>Choose a Rust executable or test to run</td></tr>
+      <tr><td><kbd>:RustLsp run</kbd></td><td>Run the target under the cursor, such as <code>fn main</code></td></tr>
+      <tr><td><kbd>Space ft</kbd>, then <kbd>cargo run</kbd></td><td>Run a binary from the terminal in the Cargo project</td></tr>
+      <tr><td><kbd>Space dr</kbd></td><td>Choose a Rust target to debug, not just run</td></tr>
+    </tbody></table><p class="note">The RustLsp commands and the debug shortcut require an active rust-analyzer client.</p></section>
     <section><h2>Git · LazyGit</h2><table aria-label="Git and LazyGit"><tbody>
       <tr><td><kbd>Space gg</kbd></td><td>Open LazyGit at the repository root</td></tr>
       <tr><td><kbd>Space gl</kbd></td><td>Commit history</td></tr>
